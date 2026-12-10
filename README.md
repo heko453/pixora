@@ -8,6 +8,6 @@ Free desktop launcher for Minecraft: Java Edition on Windows: Microsoft sign-in,
 
 This repository holds the Pixora website (`index.html`) and release downloads. Terms of use and privacy policy: https://heko453.github.io/pixora/#terms and https://heko453.github.io/pixora/#privacy
 
-Pixora is made and published by heko453, an independent developer, who is responsible for it. Security issues: please report them privately at https://github.com/heko453/pixora/security/advisories/new
+Pixora is made and published by heko453, an independent developer, who is responsible for it. Contact: pixoralauncher.app@gmail.com. Security issues: please report them privately at https://github.com/heko453/pixora/security/advisories/new
 
 NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT. Minecraft is a trademark of Mojang Synergies AB.
