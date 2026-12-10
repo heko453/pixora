@@ -91,6 +91,8 @@ footer{padding:36px max(5vw,16px) 48px;border-top:1px solid var(--line);color:va
 footer .wrap{display:flex;gap:16px 32px;justify-content:space-between;flex-wrap:wrap}
 footer a{display:inline-block;padding:3px 0}
 .legal{max-width:70ch}
+.legal p+p{margin-top:8px}
+.small b{color:var(--ink);font-weight:600}
 .legal strong{color:var(--ink);font-weight:600;letter-spacing:.01em}
 @media(max-width:900px){.feats,.gal,.cols,.facts{grid-template-columns:minmax(0,1fr)}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.flow li:nth-child(2)::after{display:none}.dl{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.nav{position:static}html{scroll-padding-top:0}.nav nav{margin-left:0;width:100%}.nav nav a{padding:10px 8px}.flow{grid-template-columns:minmax(0,1fr)}.flow li::after{display:none}td:first-child{white-space:normal}
