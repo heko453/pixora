@@ -2,7 +2,9 @@
 
 Free desktop launcher for Minecraft: Java Edition on Windows: Microsoft sign-in, Vanilla, Fabric, Forge, NeoForge, Quilt and Legacy Fabric, mods and modpacks from Modrinth.
 
-**Download:** see [Releases](https://github.com/heko453/pixora/releases/latest) (Windows 10/11, 64-bit installer).
+**Download:** coming soon (Windows 10/11, 64-bit installer). Pixora is in testing now.
+
+**Website:** https://heko453.github.io/pixora
 
 This repository holds the Pixora website (`index.html`) and release downloads.
 
