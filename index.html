@@ -6,8 +6,16 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pixora launcher</title>
-<meta name="claude:search" content="Website of Pixora, a free desktop launcher for Minecraft: Java Edition on Windows. It shows screenshots, the feature list, how Microsoft sign-in works, the privacy policy and download status. Dark page with a pixel-art sky, clouds and mountains, like a game launcher landing page.">
 <meta name="description" content="Pixora is a free Windows launcher for Minecraft: Java Edition: Microsoft sign-in, Fabric, Forge, NeoForge and Quilt, mods and modpacks from Modrinth.">
+<link rel="canonical" href="https://heko453.github.io/pixora/">
+<meta name="theme-color" content="#0b1018">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pixora launcher">
+<meta property="og:description" content="Free Windows launcher for Minecraft: Java Edition with Microsoft sign-in, every popular mod loader and the Modrinth catalog.">
+<meta property="og:url" content="https://heko453.github.io/pixora/">
+<meta property="og:image" content="https://heko453.github.io/pixora/home.jpg">
+<meta property="og:image:alt" content="Pixora home screen with a pixel-art landscape and a Play button">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="site.css">
 </head>
@@ -39,7 +47,7 @@
   </section>
 
   <div class="shot">
-    <div class="frame"><img src="home.jpg" width="1552" height="978" alt="Pixora home screen: sidebar with instances on the left, a pixel-art landscape with the selected instance and a large Play button"></div>
+    <div class="frame"><img src="home.jpg" width="1552" height="978" fetchpriority="high" alt="Pixora home screen: sidebar with instances on the left, a pixel-art landscape with the selected instance and a large Play button"></div>
     <p class="note">Home screen. Instances shown are sample data.</p>
   </div>
 
@@ -76,12 +84,12 @@
         <li><span class="dot"></span><h3>Microsoft sign-in page</h3><p>Pixora opens Microsoft’s own login page in a separate window. You type your password there, not in Pixora.</p></li>
         <li><span class="dot"></span><h3>Xbox Live</h3><p>Microsoft returns a token, which is exchanged with Xbox Live for an Xbox identity.</p></li>
         <li><span class="dot"></span><h3>Minecraft services</h3><p>Minecraft services return a game token and your profile: name, UUID and skin.</p></li>
-        <li><span class="dot"></span><h3>Play</h3><p>Pixora starts the game with that token. It goes only to Microsoft and Mojang servers.</p></li>
+        <li><span class="dot"></span><h3>Play</h3><p>Pixora passes that token to the game when it starts. Pixora itself sends it only to Microsoft and Mojang servers.</p></li>
       </ol>
       <div class="facts">
         <div><h3>Encrypted on your PC</h3><p>Tokens are stored only on your computer, encrypted by Windows. There is no Pixora server.</p></div>
         <div><h3>Nothing left behind</h3><p>The sign-in window keeps its cookies in memory only. Sign out removes the account and its tokens.</p></div>
-        <div><h3>Hidden in logs</h3><p>Tokens are masked in game logs and crash reports, so sharing a log is safe.</p></div>
+        <div><h3>Hidden in logs</h3><p>Pixora hides tokens in the game log and crash report it shows you, so copying them from Pixora is safe.</p></div>
       </div>
     </div>
   </section>
@@ -91,7 +99,7 @@
       <div>
         <h2>Privacy policy</h2>
         <p class="lead mt14">Pixora does not collect, sell or share personal data. It has no accounts of its own, no analytics and no ads.</p>
-        <p class="lead">Your settings, instances, accounts and game files stay in folders on your computer. Uninstalling Pixora and deleting its folder removes them.</p>
+        <p class="lead">Your settings and accounts stay in <code>%APPDATA%\Pixora</code>, your instances and game files in <code>%APPDATA%\.pixora</code> or the folder you choose. Uninstalling Pixora and deleting these folders removes everything.</p>
         <p class="lead">Sign-in tokens are encrypted by Windows and stored only on your computer. Pixora never sees your Microsoft password.</p>
         <p class="small">Each service below has its own privacy policy. Questions: <a href="https://github.com/heko453/pixora/issues">github.com/heko453/pixora/issues</a>. Last updated 10 December 2026.</p>
       </div>
@@ -100,10 +108,10 @@
         <table class="stack">
           <thead><tr><th>Service</th><th>Why</th></tr></thead>
           <tbody>
-            <tr><td>Microsoft, Xbox Live</td><td>Sign-in. <code>login.live.com</code>, <code>xboxlive.com</code></td></tr>
-            <tr><td>Mojang</td><td>Profile, skins, game files and Java runtime. <code>minecraftservices.com</code>, <code>mojang.com</code></td></tr>
-            <tr><td>Modrinth</td><td>Catalog search and downloads. <code>api.modrinth.com</code></td></tr>
-            <tr><td>Loader sites</td><td>Fabric, Quilt, Legacy Fabric, Forge and NeoForge versions and libraries.</td></tr>
+            <tr><td>Microsoft, Xbox Live</td><td>Sign-in. <code>login.live.com</code>, <code>login.microsoftonline.com</code>, <code>xboxlive.com</code></td></tr>
+            <tr><td>Mojang</td><td>Profile, skins, game files and Java runtime. <code>minecraftservices.com</code>, <code>mojang.com</code>, <code>minecraft.net</code></td></tr>
+            <tr><td>Modrinth</td><td>Catalog search and downloads. <code>api.modrinth.com</code>, <code>cdn.modrinth.com</code>. Modpack files may also come from <code>github.com</code>, <code>raw.githubusercontent.com</code> or <code>gitlab.com</code>, the only other hosts the Modrinth format allows.</td></tr>
+            <tr><td>Loader sites</td><td>Fabric, Quilt, Legacy Fabric, Forge and NeoForge versions and libraries. <code>fabricmc.net</code>, <code>quiltmc.org</code>, <code>legacyfabric.net</code>, <code>minecraftforge.net</code>, <code>neoforged.net</code> and the Maven repositories they list.</td></tr>
             <tr><td>GitHub</td><td>Checking for a new Pixora version at start. <code>api.github.com</code></td></tr>
           </tbody>
         </table>
@@ -115,16 +123,16 @@
     <div class="wrap cols">
       <div>
         <h2>Terms of use</h2>
-        <p class="lead mt14">Pixora is free. By installing or using it you agree to these terms. The installer shows the same text.</p>
+        <p class="lead mt14">Pixora is free. By installing or using it you agree to these terms. The installer shows the full text.</p>
         <p class="small">Last updated 10 December 2026.</p>
       </div>
       <ol class="terms">
         <li><strong>Licence.</strong> Install Pixora on your own devices and share the unmodified installer. Do not sell it, remove its notices or distribute modified copies.</li>
         <li><strong>Minecraft.</strong> Pixora is an independent launcher. You need your own licence for Minecraft: Java Edition and must follow the <a href="https://www.minecraft.net/eula">Minecraft EULA</a> and the Microsoft Services Agreement. The game and Java are downloaded directly from Mojang and Microsoft; Pixora does not include or change the game.</li>
-        <li><strong>Third-party content.</strong> Mod loaders, mods, modpacks, resource packs and shaders are made by other people and downloaded from their own servers, including Modrinth. Pixora does not create, review or control them and is not affiliated with Modrinth or the loaders' authors. You install them at your own risk and under their licences.</li>
+        <li><strong>Third-party content.</strong> Mod loaders, mods, modpacks, resource packs and shaders are made by other people and downloaded from their own servers, including Modrinth. Pixora does not create, review or control them and is not affiliated with Modrinth or the loaders’ authors. You install them at your own risk and under their licences.</li>
         <li><strong>Your account.</strong> You are responsible for your account and how you use it. Pixora is not responsible for actions Microsoft, Mojang or server owners take against an account.</li>
-        <li><strong>No warranty.</strong> Pixora is provided "as is", without warranty of any kind. Keep backups of your worlds and files.</li>
-        <li><strong>Limitation of liability.</strong> To the maximum extent permitted by law, the authors of Pixora are not liable for any damages, including loss of data, worlds, accounts or profits, arising from Pixora or third-party content. Consumer rights that your country's law does not allow to be limited are not affected.</li>
+        <li><strong>No warranty.</strong> Pixora is provided “as is”, without warranty of any kind. Keep backups of your worlds and files.</li>
+        <li><strong>Limitation of liability.</strong> To the maximum extent permitted by law, the authors of Pixora are not liable for any damages, including loss of data, worlds, accounts or profits, arising from Pixora or third-party content. Consumer rights that your country’s law does not allow to be limited are not affected.</li>
         <li><strong>Open-source parts.</strong> Their licences are in THIRD_PARTY_NOTICES.txt in the Pixora folder and under Settings → About → Licenses.</li>
         <li><strong>Changes.</strong> These terms may change with new versions. This page always shows the current text.</li>
       </ol>
