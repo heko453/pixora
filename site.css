@@ -75,6 +75,9 @@ th{color:var(--muted);font-weight:500}
 td:first-child{font-weight:600;white-space:nowrap}
 td code{color:var(--muted);font-size:13px}
 .small{font-size:14px;color:var(--muted);margin-top:18px}
+.small a,.terms a{color:var(--ink)}
+.terms{margin:0;padding-left:22px;display:grid;gap:14px;color:var(--muted);font-size:15px}
+.terms strong{color:var(--ink);font-weight:600}
 /* download */
 .dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:center;padding:clamp(28px,4vw,48px);border-radius:12px;background:linear-gradient(120deg,#163a63,#1d4f86 55%,#2a6aa8);border:1px solid rgba(255,255,255,.12)}
 .dl .lead{color:#d6e4f3;margin-top:12px}
