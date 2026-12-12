@@ -6,90 +6,131 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pixora launcher</title>
-<meta name="description" content="Pixora is a free Windows launcher for Minecraft: Java Edition: Microsoft sign-in, Fabric, Forge, NeoForge and Quilt, mods and modpacks from Modrinth.">
+<meta name="description" content="Pixora is a free Windows launcher for Minecraft: Java Edition: Microsoft sign-in, Fabric, Forge, NeoForge and Quilt, mods and modpacks from Modrinth, twenty themes.">
 <link rel="canonical" href="https://heko453.github.io/pixora/">
-<meta name="theme-color" content="#0b1018">
+<meta name="theme-color" content="#0f0b21">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Pixora launcher">
-<meta property="og:description" content="Free Windows launcher for Minecraft: Java Edition with Microsoft sign-in, every popular mod loader and the Modrinth catalog.">
+<meta property="og:description" content="Free Windows launcher for Minecraft: Java Edition with Microsoft sign-in, every popular mod loader, the Modrinth catalog and animated pixel themes.">
 <meta property="og:url" content="https://heko453.github.io/pixora/">
 <meta property="og:image" content="https://heko453.github.io/pixora/home.jpg">
-<meta property="og:image:alt" content="Pixora home screen with a pixel-art landscape and a Play button">
+<meta property="og:image:alt" content="Pixora home screen: a pixel sunset in violet, the selected instance and a Play button">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 
-<header class="nav">
-  <a class="brand" href="#top"><img src="icon.png" alt="" width="32" height="32">PIXORA</a>
-  <nav aria-label="Sections">
+<header class="top">
+  <a class="brand" href="#top"><span class="tile"><img src="icon.png" alt="" width="40" height="40"></span><span class="wordmark">PIXORA</span></a>
+  <nav class="pill" aria-label="Sections">
+    <a href="#screens">Screens</a>
+    <a href="#themes">Themes</a>
     <a href="#features">Features</a>
-    <a href="#screens">Screenshots</a>
     <a href="#signin">Sign-in</a>
     <a href="#privacy">Privacy</a>
-    <a href="#download">Download</a>
+    <a href="#terms">Terms</a>
   </nav>
+  <a class="btn play small" href="#download">Download</a>
 </header>
 
 <main id="top">
   <section class="hero">
-    <svg class="sky" id="sky" viewBox="0 0 240 120" preserveAspectRatio="xMidYMin slice" shape-rendering="crispEdges" aria-hidden="true"><g class="clouds" id="clouds" fill="#fff"></g></svg>
     <div class="hero-text">
-      <h1>Pixora: one launcher for all your Minecraft builds, mods and modpacks</h1>
-      <p class="lead">Pixora is a free desktop launcher for Minecraft: Java Edition on Windows. Sign in with your Microsoft account, pick a loader, add mods from Modrinth and press Play.</p>
+      <h1>Pixora</h1>
+      <ul class="chips" aria-label="At a glance">
+        <li>Windows 10 &amp; 11</li>
+        <li>Free</li>
+        <li>No ads</li>
+      </ul>
+      <p class="lead">One launcher for all your Minecraft: Java Edition builds. Sign in with your Microsoft account, pick a loader, add mods from Modrinth and press Play.</p>
       <div class="cta">
-        <a class="btn play" href="#download">▶ DOWNLOAD</a>
-        <a class="btn" href="#signin">How sign-in works</a>
+        <a class="btn play" href="#download"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.5v11L13 8Z"/></svg>Download</a>
+        <a class="btn ghost" href="#signin">How sign-in works</a>
       </div>
     </div>
-    <svg class="ridge" id="ridge" viewBox="0 0 240 40" preserveAspectRatio="none" shape-rendering="crispEdges" aria-hidden="true"></svg>
   </section>
 
-  <div class="shot">
-    <div class="frame"><img src="home.jpg" width="1552" height="978" fetchpriority="high" alt="Pixora home screen: sidebar with instances on the left, a pixel-art landscape with the selected instance and a large Play button"></div>
-    <p class="note">Home screen. Instances shown are sample data. Pixora is not an official Minecraft product.</p>
-  </div>
+  <section class="viewer" id="screens" aria-label="Screenshots">
+    <div class="panel">
+      <div class="tabs" role="tablist" aria-label="Launcher screens" hidden>
+        <button type="button" role="tab" id="tab-home" aria-controls="shot-home" aria-selected="true">Home</button>
+        <button type="button" role="tab" id="tab-catalog" aria-controls="shot-catalog" aria-selected="false" tabindex="-1">Catalog</button>
+        <button type="button" role="tab" id="tab-worlds" aria-controls="shot-worlds" aria-selected="false" tabindex="-1">Worlds</button>
+        <button type="button" role="tab" id="tab-design" aria-controls="shot-design" aria-selected="false" tabindex="-1">Design</button>
+      </div>
+      <div class="shot" id="shot-home" role="tabpanel" aria-labelledby="tab-home">
+        <img src="home.jpg" width="1800" height="1125" fetchpriority="high" alt="Home screen: icon rail with instances on the left, the selected instance with a large Play button over a pixel sunset, and its worlds below">
+        <p class="cap"><b>Home.</b> The selected instance, one Play button, and its mods, packs, shaders, worlds and log right below.</p>
+      </div>
+      <div class="shot" id="shot-catalog" role="tabpanel" aria-labelledby="tab-catalog">
+        <img src="catalog.jpg" width="1800" height="1125" decoding="async" alt="Catalog: Modrinth search with types and category filters on the left and mods with Install buttons">
+        <p class="cap"><b>Catalog.</b> Mods, modpacks, resource packs and shaders from Modrinth, filtered for your instance.</p>
+      </div>
+      <div class="shot" id="shot-worlds" role="tabpanel" aria-labelledby="tab-worlds">
+        <img src="worlds.jpg" width="1800" height="1125" decoding="async" alt="Worlds: every world of every instance in one list, with Play, rename, copy, backup and delete buttons">
+        <p class="cap"><b>Worlds.</b> Every world from every instance. Start one straight from the launcher, rename it, copy it or back it up.</p>
+      </div>
+      <div class="shot" id="shot-design" role="tabpanel" aria-labelledby="tab-design">
+        <img src="design.jpg" width="1800" height="1125" decoding="async" alt="Design tab: a grid of theme cards such as Dusk, Sunrise, Neon, Savanna and Nether, with a live preview on the left">
+        <p class="cap"><b>Design.</b> Themes, interface layouts, fonts, backgrounds, glow, smoothness and the launcher icon.</p>
+      </div>
+    </div>
+    <p class="note">Instances and worlds shown are sample data. Pixora is not an official Minecraft product.</p>
+  </section>
+
+  <section class="band" id="themes">
+    <div class="wrap">
+      <div class="head">
+        <h2>Twenty themes, sixteen pixel backgrounds</h2>
+        <p class="lead">Each theme sets the background, colours and glow in one click. Backgrounds are animated pixel scenes, and you can recolour any of them. Six interface layouts include strict ones with opaque panels.</p>
+      </div>
+      <div class="themes">
+        <figure><img src="theme-savanna.jpg" width="960" height="600" loading="lazy" alt="Savanna theme: orange Play button over a square pixel sun, a river and acacias"><figcaption><b>Savanna</b> A square sun over a river and acacias</figcaption></figure>
+        <figure><img src="theme-sakura.jpg" width="960" height="600" loading="lazy" alt="Sakura theme: pink Play button over a cherry grove"><figcaption><b>Sakura</b> A cherry grove with falling petals</figcaption></figure>
+        <figure><img src="theme-end.jpg" width="960" height="600" loading="lazy" alt="The End theme: an island with pillars floating in the void"><figcaption><b>The End</b> An island in the void, crystals</figcaption></figure>
+        <figure><img src="theme-storm.jpg" width="960" height="600" loading="lazy" alt="Storm theme: rain clouds and a lit window in the dark"><figcaption><b>Storm</b> Rain, lightning and a warm light in the window</figcaption></figure>
+        <figure><img src="theme-volcano.jpg" width="960" height="600" loading="lazy" alt="Volcano theme: lava flows and sparks behind the launcher panels"><figcaption><b>Volcano</b> Lava flows, ash and sparks</figcaption></figure>
+        <figure><img src="theme-graphite.jpg" width="960" height="600" loading="lazy" alt="Graphite theme with the strict classic layout: a sidebar with named sections and opaque grey panels"><figcaption><b>Graphite</b> Strict grey panels, classic sidebar</figcaption></figure>
+      </div>
+    </div>
+  </section>
 
   <section class="band" id="features">
     <div class="wrap">
-      <h2>Everything for modded and vanilla play</h2>
-      <p class="lead mt14">Create an instance, choose the game version and loader, and Pixora downloads the game, libraries and the right Java for you.</p>
+      <div class="head">
+        <h2>Everything for modded and vanilla play</h2>
+        <p class="lead">Create an instance, choose the game version and loader, and Pixora downloads the game, libraries and the right Java for you.</p>
+      </div>
       <div class="feats">
-        <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></svg><div><h3>Every popular loader</h3><p>Install any release, snapshot or old version with a mod loader in one click.</p><div class="chips"><span>Vanilla</span><span>Fabric</span><span>Forge</span><span>NeoForge</span><span>Quilt</span><span>Legacy Fabric</span></div></div></div>
-        <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><div><h3>Modrinth catalog built in</h3><p>Search mods, modpacks, resource packs and shaders with category filters. Pixora picks the file that matches your instance’s version and loader.</p></div></div>
-        <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5"/></svg><div><h3>Modpacks, your version</h3><p>Choose the exact modpack version and see every mod inside it before you install.</p></div></div>
-        <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg><div><h3>Separate instances</h3><p>Each instance keeps its own mods, worlds, configs and screenshots, so packs never break each other. Memory and JVM arguments per instance.</p></div></div>
-        <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18M3 12h18"/></svg><div><h3>Make it yours</h3><p>Five animated pixel-art landscapes, fourteen colour presets or your own palette, adjustable glow. Skins and capes in the launcher.</p></div></div>
-        <div class="feat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></svg><div><h3>Light on your PC</h3><p>Animations pause when the window is in the background, and a minimal-effects mode keeps older laptops smooth. English, Ukrainian and Russian.</p></div></div>
+        <div class="feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></svg></span><div><h3>Every popular loader</h3><p>Any release, snapshot or old version, with a mod loader, in one click.</p><ul class="chips mini"><li>Vanilla</li><li>Fabric</li><li>Forge</li><li>NeoForge</li><li>Quilt</li><li>Legacy Fabric</li></ul></div></div>
+        <div class="feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><div><h3>Modrinth catalog built in</h3><p>Search mods, modpacks, resource packs and shaders with category filters. Pixora picks the file that matches your instance’s version and loader.</p></div></div>
+        <div class="feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M8 4v5"/></svg></span><div><h3>Modpacks, your version</h3><p>Choose the exact modpack version and see every mod inside it before you install.</p></div></div>
+        <div class="feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg></span><div><h3>Separate instances</h3><p>Each instance keeps its own mods, worlds, configs and screenshots, so packs never break each other. Memory and JVM arguments per instance.</p></div></div>
+        <div class="feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18M3 12h18"/></svg></span><div><h3>All your worlds in one place</h3><p>Start a world directly from the launcher on Minecraft 1.20 and newer. Rename, copy, back up or delete it without opening the game.</p></div></div>
+        <div class="feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8Z"/><path d="M19 15v4M17 17h4"/></svg></span><div><h3>Make it yours</h3><p>Themes and backgrounds, fonts for every element, panel transparency and tint, glow, animation speed and twelve launcher icons. Share a theme as a code.</p></div></div>
+        <div class="feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3h8l1 4 3 1v4h-3v9H7v-9H4V8l3-1Z"/></svg></span><div><h3>Skins and screenshots</h3><p>Change your skin and cape with a 3D preview. Browse the screenshots from every instance in one gallery.</p></div></div>
+        <div class="feat"><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7Z"/></svg></span><div><h3>Light on your PC</h3><p>Animations pause when the window is in the background, and a minimal-effects mode keeps older laptops smooth. English, Ukrainian and Russian.</p></div></div>
       </div>
     </div>
   </section>
 
-  <section class="band pt0" id="screens">
+  <section class="band tinted" id="signin">
     <div class="wrap">
-      <h2>A closer look</h2>
-      <div class="gal">
-        <figure><div class="frame"><img src="catalog.jpg" width="1552" height="978" loading="lazy" alt="Catalog page: Modrinth search with filters on the left and mod results with Install buttons"></div><figcaption><b>Catalog.</b> Mods, modpacks, resource packs and shaders from Modrinth.</figcaption></figure>
-        <figure><div class="frame"><img src="look.jpg" width="1552" height="978" loading="lazy" alt="Appearance page: colour presets, palette editor and a live preview of the launcher"></div><figcaption><b>Appearance.</b> Presets, custom colours and a live preview.</figcaption></figure>
+      <div class="head">
+        <h2>You sign in with Microsoft. Pixora never sees your password.</h2>
+        <p class="lead">Pixora uses the official Microsoft account sign-in for Minecraft: Java Edition, the same chain of services the official launcher uses.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="band dark2" id="signin">
-    <div class="wrap">
-      <h2>You sign in with Microsoft. Pixora never sees your password.</h2>
-      <p class="lead mt14">Pixora uses the official Microsoft account sign-in for Minecraft: Java Edition, the same chain of services the official launcher uses.</p>
       <ol class="flow">
         <li><span class="dot"></span><h3>Microsoft sign-in page</h3><p>Pixora opens Microsoft’s own login page in a separate window. You type your password there, not in Pixora.</p></li>
         <li><span class="dot"></span><h3>Xbox Live</h3><p>Microsoft returns a token, which is exchanged with Xbox Live for an Xbox identity.</p></li>
         <li><span class="dot"></span><h3>Minecraft services</h3><p>Minecraft services return a game token and your profile: name, UUID and skin.</p></li>
-        <li><span class="dot"></span><h3>Play</h3><p>Pixora passes that token to the game when it starts. Pixora itself sends it only to Microsoft and Mojang servers.</p></li>
+        <li><span class="dot"></span><h3>Play</h3><p>Pixora passes that token to the game when it starts. It sends the token only to Microsoft and Mojang servers.</p></li>
       </ol>
       <div class="facts">
         <div><h3>Encrypted on your PC</h3><p>Tokens are stored only on your computer, encrypted by Windows. There is no Pixora server.</p></div>
         <div><h3>Nothing left behind</h3><p>The sign-in window keeps its cookies in memory only. Sign out removes the account and its tokens.</p></div>
-        <div><h3>Hidden in logs</h3><p>Pixora hides tokens in the game log and crash report it shows you, so copying them from Pixora is safe.</p></div>
+        <div><h3>Hidden in logs</h3><p>Pixora hides tokens in the game log and crash report it shows you, so copying them from the launcher is safe.</p></div>
       </div>
     </div>
   </section>
@@ -103,7 +144,7 @@
         <p class="lead">Sign-in tokens are encrypted by Windows and stored only on your computer. Pixora never sees your Microsoft password.</p>
         <p class="small"><b>Who is responsible:</b> Pixora and this website are made and published by heko453, an independent developer, who is responsible for them and for this policy. Contact: email <a href="mailto:pixoralauncher.app@gmail.com">pixoralauncher.app@gmail.com</a>, <a href="https://github.com/heko453/pixora/issues">public questions</a> or <a href="https://github.com/heko453/pixora/security/advisories/new">a private report</a>. Last updated 10 December 2026.</p>
       </div>
-      <div>
+      <div class="card">
         <h3 class="mb8">Pixora connects only to these services</h3>
         <table class="stack">
           <thead><tr><th>Service</th><th>Why</th></tr></thead>
@@ -128,7 +169,7 @@
     </div>
   </section>
 
-  <section class="band pt0" id="terms">
+  <section class="band" id="terms">
     <div class="wrap cols">
       <div>
         <h2>Terms of use</h2>
@@ -153,13 +194,14 @@
     </div>
   </section>
 
-  <section class="band pt0" id="download">
+  <section class="band" id="download">
     <div class="wrap dl">
+      <img src="icon.png" alt="" width="96" height="96">
       <div>
         <h2>Download Pixora</h2>
         <p class="lead">Windows 10 and 11, 64-bit installer. Pixora is in testing now; the public download will appear here.</p>
       </div>
-      <span class="btn play" aria-disabled="true">COMING SOON</span>
+      <span class="btn play soon">Coming soon</span>
     </div>
   </section>
 </main>
@@ -171,7 +213,7 @@
       <p>Minecraft is a trademark of Mojang Synergies AB. Microsoft, Windows and Xbox are trademarks of the Microsoft group of companies. Modrinth, Fabric, Quilt, Forge and NeoForge belong to their owners; mod, modpack and shader names and icons belong to their authors.</p>
       <p>Pixel font: Press Start 2P, © 2012 The Press Start 2P Project Authors, <a href="fonts/OFL.txt">SIL Open Font License 1.1</a>.</p>
     </div>
-    <p><a href="#terms">Terms</a> · <a href="#privacy">Privacy</a> · <a href="mailto:pixoralauncher.app@gmail.com">Contact</a> · <a href="https://github.com/heko453/pixora/security/advisories/new">Report a security issue</a> · © 2026 heko453</p>
+    <p class="links"><a href="#terms">Terms</a><a href="#privacy">Privacy</a><a href="mailto:pixoralauncher.app@gmail.com">Contact</a><a href="https://github.com/heko453/pixora/security/advisories/new">Report a security issue</a><span>© 2026 heko453</span></p>
   </div>
 </footer>
 
